@@ -1,15 +1,16 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "packageId": "vn.himc.assetmanagement",
-  "artifactName": "HIMC-Asset-Management-1.0.2.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/AssetManagement/releases/latest/download/HIMC-Asset-Management-1.0.2.apk",
-  "sha256": "8567825798d97bd96ed66fe4eb9f16ca1e88efcd73d9f63d9d523741de7ffa85",
+  "artifactName": "HIMC-Asset-Management-1.0.3.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/AssetManagement/releases/latest/download/HIMC-Asset-Management-1.0.3.apk",
+  "sha256": "635642cd05d47f03af753dc756631a7269fd05cb106ab92f68d913519bee120a",
   "minSupportedVersionCode": 1,
   "changelog": [
     "Ẩn thông tin địa chỉ máy chủ trên màn hình đăng nhập",
-    "Làm lại nút kiểm tra cập nhật, có phản hồi khi đang ở bản mới nhất",
-    "Sửa tình trạng treo khi cài đặt bản mới bằng phiên PackageInstaller"
+    "Làm lại nút kiểm tra cập nhật, phản hồi ngay trên màn hình",
+    "Kiểm tra cập nhật ổn định hơn với máy chủ dự phòng",
+    "Sửa treo khi cài đặt bằng phiên PackageInstaller và hướng dẫn khi Play Protect hỏi"
   ],
   "publishedAt": "2026-12-30"
 }
