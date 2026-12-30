@@ -1,15 +1,15 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "packageId": "vn.himc.assetmanagement",
-  "artifactName": "HIMC-Asset-Management-1.0.1.apk",
-  "apkUrl": "https://github.com/PhamQuangMien/AssetManagement/releases/latest/download/HIMC-Asset-Management-1.0.1.apk",
-  "sha256": "baafeca8e0667a749ea16e3216f5552828724dc4bce9ce2dc3ecb779ef871618",
+  "artifactName": "HIMC-Asset-Management-1.0.2.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/AssetManagement/releases/latest/download/HIMC-Asset-Management-1.0.2.apk",
+  "sha256": "8567825798d97bd96ed66fe4eb9f16ca1e88efcd73d9f63d9d523741de7ffa85",
   "minSupportedVersionCode": 1,
   "changelog": [
-    "Thêm kiểm tra và cập nhật ngay trên màn hình đăng nhập",
-    "Cập nhật địa chỉ máy chủ nội bộ mặc định",
-    "Giữ nguyên đăng nhập, xem ảnh camera và cập nhật tài sản"
+    "Ẩn thông tin địa chỉ máy chủ trên màn hình đăng nhập",
+    "Làm lại nút kiểm tra cập nhật, có phản hồi khi đang ở bản mới nhất",
+    "Sửa tình trạng treo khi cài đặt bản mới bằng phiên PackageInstaller"
   ],
   "publishedAt": "2026-12-30"
 }
