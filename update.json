@@ -1,0 +1,16 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "packageId": "vn.himc.assetmanagement",
+  "artifactName": "HIMC-Asset-Management-1.0.0.apk",
+  "apkUrl": "https://github.com/PhamQuangMien/AssetManagement/releases/latest/download/HIMC-Asset-Management-1.0.0.apk",
+  "sha256": "9d480532794e665362d9d0d8e0fa9f20aea9c08732fe18b88ad068efb9c46fa4",
+  "minSupportedVersionCode": 1,
+  "changelog": [
+    "Bản đầu tiên: đăng nhập, chọn phân hệ Camera và Quản lý tài sản",
+    "Camera: danh sách và xem ảnh trực tiếp, chỉ xem",
+    "Tài sản: dự án gần nhất theo định vị; cập nhật vĩ độ, kinh độ, ghi chú vị trí và hình ảnh",
+    "Tự kiểm tra cập nhật qua GitHub Releases"
+  ],
+  "publishedAt": "2026-12-30"
+}
